@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Veterinaria - Registro de animales</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav-header">
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html">
+          <img src="https://i.pinimg.com/736x/02/62/33/0262331c9eb1a5a9a878065f1f899726.jpg"
+              alt="Logo Veterinaria"
+              width="40" height="40">
+        </a>
+        <span>Veterinaria</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="about.html">Sobre nosotros</a></li>
+        <li><a href="galery.html">Galería</a></li>
+        <li><a href="contact.html">Contactos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="form-card">
+      <h1>Registrar animal</h1>
+
+      <form id="animalForm">
+        <div class="field">
+          <label for="nombre">Nombre del animal</label>
+          <input id="nombre" name="nombre" type="text" required maxlength="100" />
+        </div>
+
+        <div class="field">
+          <label for="especie">Especie</label>
+          <input id="especie" name="especie" type="text" required maxlength="100" />
+        </div>
+
+        <div class="field small">
+          <label for="edad">Edad</label>
+          <input id="edad" name="edad" type="number" min="0" max="200" required />
+        </div>
+
+        <div class="field">
+          <label for="propietario">Nombre del propietario</label>
+          <input id="propietario" name="propietario" type="text" required maxlength="100" />
+        </div>
+
+        <div class="field">
+          <label for="telefono">Teléfono de contacto</label>
+          <input id="telefono" name="telefono" type="tel" required maxlength="20" />
+        </div>
+
+        <div class="actions">
+          <button type="submit">Registrar</button>
+        </div>
+
+        <div id="message" class="message"></div>
+      </form>
+    </section>
+
+    <section class="list-card">
+      <h2>Animales registrados</h2>
+      <div id="lista"></div>
+    </section>
+  </main>
+
+  <!-- El script debe ir aquí, al final del body -->
+  <script src="script.js"></script>
+</body>
+</html>
